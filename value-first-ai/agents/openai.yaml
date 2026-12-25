@@ -1,0 +1,14 @@
+interface:
+  display_name: Value-first AI
+  short_description: Tối ưu giá trị, tài nguyên và chất lượng AI
+  default_prompt: Áp dụng $value-first-ai để giải quyết mục tiêu của tôi với hiệu
+    quả thực tế cao nhất.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
