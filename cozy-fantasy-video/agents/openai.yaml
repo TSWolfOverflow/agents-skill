@@ -1,0 +1,14 @@
+interface:
+  display_name: Cozy Fantasy Video Studio
+  short_description: Create cozy animated fantasy videos and vertical shorts
+  default_prompt: Use $cozy-fantasy-video to create a cozy fantasy episode with consistent
+    characters, original music, and a custom vertical short.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
